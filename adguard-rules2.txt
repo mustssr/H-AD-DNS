@@ -1,5 +1,5 @@
 ! Title: H-AD-DNS-PLUS
-! Last modified: 2026-12-25-11:37PM(UTC+8)
+! Last modified: 2026-12-26-05:15AM(UTC+8)
 ! Total rules: 117463
 
 *-ad.sm.cn*
@@ -63099,7 +63099,6 @@
 ||kassuternes.qpon^
 ||kastropolites.com^
 ||kastropolites.com^$dnsrewrite=ad-block.dns.adguard.com
-||kastropolites.com^[Adblock Plus]
 ||kasvutarinat.fi^
 ||kasyapiserve.com^
 ||katalysthealthblog.com^
@@ -111410,6 +111409,7 @@
 ||vikingluck1.fr^
 ||vilayetronyons.cyou^
 ||vildnephila.qpon^
+||villagernewsmod.net^[Adblock Plus]
 ||villagetraitgarret.com^
 ||villagybullion.cyou^
 ||villainoussession.com^
